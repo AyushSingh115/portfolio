@@ -9,7 +9,7 @@ const Contact = () => {
 
     emailjs.sendForm(
       "service_r7jr44f",   // EmailJS Service ID
-      "template_hcolo0e",  // EmailJS Template ID
+      "template_ra0frrv",  // EmailJS Template ID
       form.current,
       "5W0UgGfVu9r98ifcN"  // EmailJS Public Key
     )
@@ -36,7 +36,7 @@ const Contact = () => {
           {/* Name Input */}
           <input 
             type="text" 
-            name="user_name"
+            name="from_name"
             placeholder="Your Name" 
             required
             className="w-full p-4 bg-gray-800 bg-opacity-60 rounded-lg 
@@ -47,7 +47,7 @@ const Contact = () => {
           {/* Email Input */}
           <input 
             type="email" 
-            name="user_email"
+            name="from_email"
             placeholder="Your Email" 
             required
             className="w-full p-4 bg-gray-800 bg-opacity-60 rounded-lg 
